@@ -1,0 +1,19 @@
+{
+  "name": "presentr-connect",
+  "displayName": "Presentr Connect",
+  "version": "1.0.0",
+  "description": "Set up a translated in-person conversation and get a link that opens it on your phone in Presentr Connect.",
+  "author": {
+    "name": "Presentr (T3 Interactive LLC)",
+    "url": "https://connect.presentr.me"
+  },
+  "homepage": "https://connect.presentr.me",
+  "license": "MIT",
+  "keywords": [
+    "translation",
+    "interpreter",
+    "languages",
+    "conversation"
+  ],
+  "repository": "https://github.com/michaelw-pr/presentr-connect-plugin"
+}

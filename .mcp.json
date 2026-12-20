@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "presentr-connect": {
+      "type": "http",
+      "url": "https://connect.presentr.me/api/mcp/claude"
+    }
+  }
+}
